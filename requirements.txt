@@ -1,0 +1,3 @@
+# craftpanel has no runtime dependencies (Python 3.11+ standard library only).
+# For development/tests:
+pytest>=8.0

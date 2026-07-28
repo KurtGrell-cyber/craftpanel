@@ -1,0 +1,22 @@
+[project]
+name = "craftpanel"
+version = "1.0.0"
+description = "A command-line manager for Minecraft servers: start, backup, monitor, plugins."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Kurt Grell" }]
+dependencies = []
+
+[project.scripts]
+craftpanel = "craftpanel.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["craftpanel"]

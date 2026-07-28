@@ -1,0 +1,13 @@
+# craftpanel configuration — copy to `craftpanel.toml` and edit.
+[server]
+directory = "."            # folder containing the server jar
+jar = "server.jar"         # the server jar filename
+java = "java"              # path to the java executable
+min_ram = "1G"             # -Xms
+max_ram = "2G"             # -Xmx
+jvm_args = []              # extra JVM flags
+worlds = ["world", "world_nether", "world_the_end"]
+
+[backup]
+directory = "backups"      # where .zip backups are written
+keep = 10                  # how many backups to keep when pruning

@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+
+# craftpanel local
+craftpanel.toml
+backups/
+server.jar
+eula.txt
+
+# OS
+.DS_Store
+Thumbs.db
